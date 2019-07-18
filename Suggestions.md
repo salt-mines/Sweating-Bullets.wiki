@@ -1,0 +1,14 @@
+Suggestions for the game:
+* Respawn timer
+* Menu access while dead
+* Air control
+* Kill feed
+* Shooting indicators visible for other players
+* Sprint
+* Crouching
+* Health/Ammo systems
+* UI for health/ammo
+* Weapon switching
+* Scoreboard (with TAB?)
+* Names above players?
+
