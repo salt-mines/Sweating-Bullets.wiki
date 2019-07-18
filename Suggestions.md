@@ -11,4 +11,5 @@ Suggestions for the game:
 * Weapon switching
 * Scoreboard (with TAB?)
 * Names above players?
+* Non-instagib pistol pls
 
