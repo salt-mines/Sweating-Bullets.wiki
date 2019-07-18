@@ -12,4 +12,5 @@ Suggestions for the game:
 * Scoreboard (with TAB?)
 * Names above players?
 * Non-instagib pistol pls
+* Headshot dmg?
 
