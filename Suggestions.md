@@ -16,3 +16,4 @@ Suggestions for the game:
 * Spawn control (nearby players)
 * Fix sensitivity being framerate-dependent
 * Light probes and player visibility
+* Players flickering when teleporting and dying (disabling interpolation when teleporting)
