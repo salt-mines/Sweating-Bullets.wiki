@@ -13,4 +13,6 @@ Suggestions for the game:
 * Names above players?
 * Non-instagib pistol pls
 * Headshot dmg?
-
+* Spawn control (nearby players)
+* Fix sensitivity being framerate-dependent
+* Light probes and player visibility
