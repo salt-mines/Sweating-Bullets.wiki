@@ -17,5 +17,6 @@ Suggestions for the game:
 * ~Fix sensitivity being framerate-dependent~
 * ~Light probes and player visibility~
 * ~Players flickering when teleporting and dying (disabling interpolation when teleporting)~
-
 * Bolt action rifle instead of railgun? Trench gun for shotgun?
+
+* Last round of guns doesn't make a sound
